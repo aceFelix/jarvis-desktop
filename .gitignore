@@ -14,3 +14,6 @@ coverage/
 Thumbs.db
 .idea/
 .vscode/
+
+# 本地备份
+*.bak
